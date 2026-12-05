@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Shekhar Shrivas</h1>
 <h3 align="center">A passionate Software developer from India</h3>
 
-- 🔭 I’m currently working on **CNN Deep Learning**
+- 🔭 I’m a Full Stack Developer passionate about building scalable web applications and exploring AI, Machine Learning, and Agentic AI.
 
 - 🌱 I’m currently learning **Creative Problem Solving**
 
